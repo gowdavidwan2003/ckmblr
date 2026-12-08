@@ -1,0 +1,45 @@
+{
+  "edition_date": "2026-12-08",
+  "fetched_at": "2026-12-08T00:12:01.386442+00:00",
+  "markets": {
+    "robusta": {
+      "symbol": "ICEEUR:RC1!",
+      "close": 2785,
+      "change_pct": -4.06,
+      "change_abs": -118,
+      "open": 2890,
+      "high": 2910,
+      "low": 2770,
+      "unit": "USD per tonne",
+      "contract": "Robusta Coffee Futures",
+      "as_of": "2026-12-07T20:49:00+00:00",
+      "source": "TradingView scanner (ICEEUR:RC1!)"
+    },
+    "arabica": {
+      "symbol": "ICEUS:KC1!",
+      "close": 267.8,
+      "change_pct": -0.06,
+      "change_abs": -0.15,
+      "open": 267.45,
+      "high": 270.3,
+      "low": 263.15,
+      "unit": "US cents per lb",
+      "contract": "Coffee C Futures",
+      "as_of": "2026-12-07T18:45:37+00:00",
+      "source": "TradingView scanner (ICEUS:KC1!)",
+      "cross_check": {
+        "symbol": "KC=F",
+        "close": 267.8,
+        "change_abs": -4.15,
+        "change_pct": -1.53,
+        "unit": "US cents per lb",
+        "contract": "Coffee Dec 26",
+        "as_of": "2026-12-07",
+        "source": "Yahoo Finance daily bar (KC=F)"
+      }
+    }
+  },
+  "errors": {
+    "pepper": "HTTP Error 500: Internal Server Error"
+  }
+}
