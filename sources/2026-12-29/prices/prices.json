@@ -1,0 +1,46 @@
+{
+  "edition_date": "2026-12-29",
+  "fetched_at": "2026-12-29T00:06:55.892475+00:00",
+  "markets": {
+    "robusta": {
+      "symbol": "ICEEUR:RC1!",
+      "close": 2889,
+      "change_pct": 2.16,
+      "change_abs": 61,
+      "open": 2852,
+      "high": 2901,
+      "low": 2839,
+      "unit": "USD per tonne",
+      "contract": "Robusta Coffee Futures",
+      "as_of": "2026-12-24T15:26:05.215141+00:00",
+      "source": "TradingView scanner (ICEEUR:RC1!)",
+      "pre_settle": "Timestamped 15:26 UTC on 2026-12-24, before that session's ~16:30 UTC settle -- an intraday print, not a close. Do not put it on a card as a closing price."
+    },
+    "arabica": {
+      "symbol": "ICEUS:KC1!",
+      "close": 287.6,
+      "change_pct": -1.89,
+      "change_abs": -5.55,
+      "open": 292,
+      "high": 292,
+      "low": 285.55,
+      "unit": "US cents per lb",
+      "contract": "Coffee C Futures",
+      "as_of": "2026-12-28T18:29:58.104156+00:00",
+      "source": "TradingView scanner (ICEUS:KC1!)",
+      "cross_check": {
+        "symbol": "KC=F",
+        "close": 287.6,
+        "change_abs": -5.55,
+        "change_pct": -1.89,
+        "unit": "US cents per lb",
+        "contract": "Coffee May 27",
+        "as_of": "2026-12-28",
+        "source": "Yahoo Finance daily bar (KC=F)"
+      }
+    }
+  },
+  "errors": {
+    "pepper": "HTTP Error 500: Internal Server Error"
+  }
+}
